@@ -5,3 +5,6 @@
 .DS_Store
 
 /config.local.php
+
+/public/private/config.local.php
+/public/private/probe.txt
