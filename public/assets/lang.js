@@ -17,7 +17,7 @@
     'Menü':'Menu', 'Siparişlerim':'My orders', 'Yönetim':'Admin', 'Siparişim':'My order', 'Giriş yap':'Sign in', 'Çıkış':'Sign out',
     'LOKMA\'YA HOŞ GELDİNİZ':'WELCOME TO LOKMA', 'Tekrar merhaba.':'Welcome back.', 'Birlikte başlayalım.':'Let’s get started.',
     'Siparişlerinize devam etmek için giriş yapın.':'Sign in to continue with your order.', 'Sipariş oluşturmak için hesabınızı açın.':'Create an account to place an order.',
-    'Adınız':'Your name', 'E-posta':'Email', 'Şifre':'Password', 'Hesap oluştur':'Create account', 'Hesabınız yok mu?':'Don’t have an account?',
+    'Adınız':'Your name', 'E-posta veya kullanıcı adı':'Email or username', 'E-posta':'Email', 'Şifre':'Password', 'Hesap oluştur':'Create account', 'Hesabınız yok mu?':'Don’t have an account?',
     'Kayıt olun':'Sign up', 'Zaten hesabınız var mı?':'Already have an account?', 'Giriş yapın':'Sign in',
     'MASANIZA DOĞRU':'ON ITS WAY TO YOUR TABLE', 'Siparişiniz':'Your order', 'Henüz bir ürün seçmediniz.':'You have not selected any items yet.',
     'Menüye dön':'Back to menu', 'Adet':'Quantity', '/ adet':'/ each', 'Sepeti güncelle':'Update cart',
