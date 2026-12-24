@@ -14,6 +14,7 @@
     'San Sebastian':'Basque cheesecake', 'Ormanı meyveleri sosuyla.':'With forest berry sauce.', 'Sütlaç':'Baked rice pudding',
     'Fırında, tarçın dokunuşuyla.':'Oven baked with a touch of cinnamon.', 'Ev yapımı limonata':'Homemade lemonade',
     'Taze limon ve nane ile.':'With fresh lemon and mint.', 'Türk kahvesi':'Turkish coffee', 'Geleneksel sunumuyla.':'Served in the traditional style.',
+    'Kremalı mantar çorbası':'Creamy mushroom soup', 'Taze mantar ve krema ile.':'With fresh mushrooms and cream.', 'Domatesli fesleğenli makarna':'Tomato basil pasta', 'Domates sosu ve taze fesleğenle.':'With tomato sauce and fresh basil.', 'Tavuklu Akdeniz salatası':'Mediterranean chicken salad', 'Izgara tavuk, yeşillikler, peynir ve zeytin.':'Grilled chicken, greens, cheese and olives.', 'Izgara tavuk':'Grilled chicken', 'Izgara sebzeler eşliğinde.':'With grilled vegetables.', 'Antep fıstıklı cheesecake':'Pistachio cheesecake', 'Antep fıstığı ile hazırlanan cheesecake.':'Cheesecake made with pistachios.',
     'Menü':'Menu', 'Siparişlerim':'My orders', 'Yönetim':'Admin', 'Siparişim':'My order', 'Giriş yap':'Sign in', 'Çıkış':'Sign out',
     'LOKMA\'YA HOŞ GELDİNİZ':'WELCOME TO LOKMA', 'Tekrar merhaba.':'Welcome back.', 'Birlikte başlayalım.':'Let’s get started.',
     'Siparişlerinize devam etmek için giriş yapın.':'Sign in to continue with your order.', 'Sipariş oluşturmak için hesabınızı açın.':'Create an account to place an order.',
