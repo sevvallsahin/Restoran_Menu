@@ -1,0 +1,31 @@
+services:
+  web:
+    build: .
+    ports: ["8080:80"]
+    environment:
+      DB_HOST: db
+      DB_NAME: restoran_menu
+      DB_USER: restoran
+      DB_PASSWORD: restoran_local
+    volumes:
+      - ./public/uploads:/var/www/html/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: restoran_menu
+      MYSQL_USER: restoran
+      MYSQL_PASSWORD: restoran_local
+      MYSQL_ROOT_PASSWORD: local_root_password
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-plocal_root_password"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+volumes:
+  mysql_data:
