@@ -3,3 +3,5 @@
 !/public/uploads/.htaccess
 .env
 .DS_Store
+
+/config.local.php
